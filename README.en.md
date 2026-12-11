@@ -6,9 +6,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E293B&height=130&section=header&text=Sandra%20Puerto&fontSize=42&fontColor=F8FAFC&fontAlignY=44&desc=Systems%20Administrator%20%7C%20Infrastructure,%20Security%20%26%20Automation&descSize=15&descColor=94A3B8&descAlignY=72" width="100%" alt="Sandra Puerto - Systems Administrator"/>
+# Sandra Puerto
 
-<br/><br/>
+### Systems Administrator &nbsp;|&nbsp; Infrastructure, Security & Automation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sandra%20Puerto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sandra-puerto)
 [![Web Resume](https://img.shields.io/badge/Web-sandrapuerto.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=F59E0B)](https://sandrapuerto.com)
