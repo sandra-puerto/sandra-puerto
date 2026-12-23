@@ -1,88 +1,155 @@
-<div align="right">
+<div align="center">
 
-[Español](README.md) &nbsp;|&nbsp; **English**
+<a href="https://github.com/isora-cloud-group">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Sandra%20Puerto&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Systems%20Administrator&descAlignY=60&descSize=15" width="100%" alt="Sandra Puerto - Systems Administrator" />
+</a>
+
+[Español](README.md) | **English**
+
+<br>
+
+<a href="https://sandrapuerto.com/">
+  <img src="https://img.shields.io/badge/Website-sandrapuerto.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+</a>
+<a href="https://www.linkedin.com/">
+  <img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/isora-cloud-group">
+  <img src="https://img.shields.io/badge/Isora%20Cloud%20Group-Organization-181717?style=for-the-badge&logo=github&logoColor=white" alt="Isora Cloud Group" />
+</a>
 
 </div>
+
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A0F172A%2C100%3A1E293B&height=130&section=header&text=Sandra%20Puerto&fontSize=42&fontColor=F8FAFC&fontAlignY=44&desc=Systems%20Administrator%20%7C%20Infrastructure%2C%20Security%20%26%20Automation&descSize=15&descColor=94A3B8&descAlignY=72" width="100%" alt="Sandra Puerto - Systems Administrator"/>
+### Secure, automated, and cost-effective infrastructure.
 
-<br/><br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sandra%20Puerto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sandra-puerto)
-[![Professional Website](https://img.shields.io/badge/Web-sandrapuerto.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=F59E0B)](https://sandrapuerto.com)
-[![Isora Cloud Group](https://img.shields.io/badge/GitHub%20Org-Isora%20Cloud%20Group-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/isora-cloud-group)
-[![Email](https://img.shields.io/badge/Contact-Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contacto@sandrapuerto.com)
+I design simple, reproducible, and well-documented solutions under the principle of least privilege, balancing technical security standards with the economic sustainability of each implementation.
 
 </div>
 
-<br/>
+## 👩‍💻 Professional Profile
 
-> **Architecture philosophy:** *Secure, automated infrastructure at the right cost.*  
-> I design simple, reproducible, and well-documented infrastructure solutions, applying the principle of least privilege and balancing security controls with each organization's operational and economic sustainability.
+Systems Administrator (SysAdmin) focused on **IT support and infrastructure**, with experience in hybrid Linux and Windows environments, virtualization, corporate services administration, hardening, and operational automation.
 
----
+My approach combines operational continuity, access control, and resource optimization through technically sound, documented, and reproducible solutions.
 
-### Professional Profile
+I am especially interested in designing architectures that meet real operational needs, reduce unnecessary dependencies, and maintain full control over infrastructure and data.
 
-Systems Administrator focused on **IT infrastructure and operations**, with experience across hybrid **Linux and Windows** environments, technical support, virtualization, corporate service administration, system hardening, and operational automation. My approach combines operational continuity, access control, and resource optimization through maintainable, documented solutions aligned with the actual needs of each environment.
+## 🚀 Featured Projects
 
----
-
-### Isora Cloud Group — Open Source Projects
-
-Founder and architect of **[Isora Cloud Group](https://github.com/isora-cloud-group)**, an organization focused on reproducible tools and solutions for systems administration, security, observability, and IT operations standardization.
+I develop and design solutions focused on infrastructure, security, and systems administration, prioritizing reproducible architectures, access controls, and operational efficiency.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/isora-cloud-group/Isora-Sentinel">Isora-Sentinel</a></h4>
-      <sub><code>PowerShell</code> · <code>Windows Security</code> · <code>Auditing</code> · <code>NDJSON</code></sub>
-      <br/><br/>
-      A native Windows suite with no third-party dependencies, designed for preventive maintenance, system integrity recovery, and security auditing. Includes SHA-256 integrity checks (<code>--audit</code>), Authenticode signature validation, and structured NDJSON telemetry to support traceability.
+      <h3>🛡️ Isora-Sentinel</h3>
+      <p><b>PowerShell · Windows Security · Auditing</b></p>
+      Native Windows suite focused on preventive maintenance, security auditing, integrity recovery, and structured report generation.
+      <p><a href="https://github.com/isora-cloud-group/isora-sentinel">↗ View repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/isora-cloud-group/cockpit-readonly-monitor">cockpit-readonly-monitor</a></h4>
-      <sub><code>Bash</code> · <code>Ubuntu Server</code> · <code>Polkit</code> · <code>PCP</code></sub>
-      <br/><br/>
-      A hardened Cockpit provisioning approach based on the principle of least privilege. Separates web observability from privileged administration through read-only <code>polkit</code> policies, a monitoring account without <code>sudo</code>, SSH access restrictions, and controlled network exposure.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/isora-cloud-group/docker-filebrowser">docker-filebrowser</a></h4>
-      <sub><code>Docker Compose</code> · <code>Hardening</code> · <code>Loopback</code></sub>
-      <br/><br/>
-      A hardened container deployment template for File Browser. Supports image version configuration and pinning through <code>.env</code>, restricts network exposure to <code>127.0.0.1</code>, avoids running as <code>root</code>, and keeps file and database persistence decoupled.
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/isora-cloud-group/mongodb-selective-seeder">mongodb-selective-seeder</a></h4>
-      <sub><code>Python</code> · <code>Docker</code> · <code>MongoDB</code></sub>
-      <br/><br/>
-      An interactive containerized tool for inspecting MongoDB <code>.archive</code> backups and selecting which databases to restore. Automates selective, idempotent restoration on the container's first startup without requiring Python dependencies on the host.
+      <h3>📊 Cockpit Read-Only Monitor</h3>
+      <p><b>Ubuntu Server · Polkit · PCP</b></p>
+      Linux observability implementation under the principle of least privilege, separating server monitoring from privileged administration.
+      <p><a href="https://github.com/isora-cloud-group/cockpit-readonly-monitor">↗ View repository</a></p>
     </td>
   </tr>
 </table>
 
-**Role and attribution:** My contribution includes requirements analysis, architecture design, technical specification, technology selection, and project technical direction. When agentic AI tools support the implementation process, their involvement is transparently identified in the relevant documentation.
+### ☁️ Isora Cloud Group
 
----
+These projects are part of a broader catalog of open-source tools and solutions developed under **Isora Cloud Group (ICG)**.
 
-### Technical Stack and Standards
+Explore the organization's other repositories and projects:
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Infrastructure and Virtualization** | ![Ubuntu](https://img.shields.io/badge/Ubuntu%20Server-1E293B?style=flat-square&logo=ubuntu&logoColor=E95420) ![Proxmox](https://img.shields.io/badge/Proxmox%20VE-1E293B?style=flat-square&logo=proxmox&logoColor=E57000) ![Windows Server](https://img.shields.io/badge/Windows%20Server-1E293B?style=flat-square&logo=windows&logoColor=0078D6) ![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=2496ED) ![Nginx](https://img.shields.io/badge/Nginx-1E293B?style=flat-square&logo=nginx&logoColor=009639) |
-| **Security and Networking** | ![Hardening](https://img.shields.io/badge/Hardening%20%2F%20PoLP-0F172A?style=flat-square) ![Cloudflare](https://img.shields.io/badge/Cloudflare%20Tunnel-1E293B?style=flat-square&logo=cloudflare&logoColor=F38020) ![Tailscale](https://img.shields.io/badge/Tailscale-1E293B?style=flat-square&logo=tailscale&logoColor=white) ![OpenSSH](https://img.shields.io/badge/SSH%20%2F%20MFA-1E293B?style=flat-square&logo=gnubash&logoColor=white) |
-| **Automation and Scripting** | ![Bash](https://img.shields.io/badge/Bash-1E293B?style=flat-square&logo=gnubash&logoColor=4EAA25) ![PowerShell](https://img.shields.io/badge/PowerShell-1E293B?style=flat-square&logo=powershell&logoColor=5391FE) ![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=3776AB) |
-| **IT Operations and Governance** | ![Active Directory](https://img.shields.io/badge/Active%20Directory-1E293B?style=flat-square&logo=microsoft&logoColor=00A4EF) ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-1E293B?style=flat-square&logo=microsoft&logoColor=D83B01) ![GLPI](https://img.shields.io/badge/GLPI%20%2F%20ITAM-0F172A?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=4169E1) |
+<div align="center">
+  <a href="https://github.com/isora-cloud-group?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20all%20repositories-Isora%20Cloud%20Group-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all public repositories of Isora Cloud Group" />
+  </a>
+</div>
+
+## 🧰 Tech Stack
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🖥️ Infrastructure & Virtualization</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu Server" />
+        <img src="https://img.shields.io/badge/Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox VE" />
+        <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows Server" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔐 Security & Networking</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Hardening-334155?style=flat-square" alt="Hardening" />
+        <img src="https://img.shields.io/badge/Cloudflare_Tunnel-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Tunnel" />
+        <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale" />
+        <img src="https://img.shields.io/badge/OpenSSH-222222?style=flat-square&logo=openssh&logoColor=white" alt="OpenSSH" />
+        <img src="https://img.shields.io/badge/MFA-2563EB?style=flat-square" alt="MFA" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ Automation & Scripting</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+        <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏢 IT Operations & Services</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Active Directory" />
+        <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white" alt="Microsoft 365" />
+        <img src="https://img.shields.io/badge/GLPI-2C3E50?style=flat-square" alt="GLPI" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/ITAM-475569?style=flat-square" alt="ITAM" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+## 🎯 Professional Focus
+
+- **Operational Continuity:** availability and stability of services and infrastructure.
+- **Security by Design:** least privilege, reduced attack surface, and access controls.
+- **Operational Efficiency:** simple architectures, resource reuse, and cost optimization.
+- **Automation:** reproducible procedures that reduce manual tasks and operational errors.
+- **Documentation:** maintainable, traceable, and transferable solutions.
+
+## 📚 Education & Continuous Learning
+
+- B.Sc. in Software Engineering — Universidad de La Salle (in progress).
+- Technologist in Software Analysis and Development — SENA.
+- Training in networking and systems administration.
+- Linux Unhatched — Cisco Networking Academy.
+- Complementary training in Microsoft 365 services.
+
+## 📫 Contact
+
+<div align="center">
+  <a href="https://sandrapuerto.com/">
+    <img src="https://img.shields.io/badge/Portfolio%20%26%20CV-sandrapuerto.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio and CV" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</div>
 
 ---
 
 <div align="center">
 
-**Let's talk about infrastructure, security, and IT operations.**  
-[contacto@sandrapuerto.com](mailto:contacto@sandrapuerto.com) &nbsp;·&nbsp; [sandrapuerto.com](https://sandrapuerto.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/sandra-puerto)
+*Well-designed infrastructure is also a way to optimize the business.*
 
 </div>
