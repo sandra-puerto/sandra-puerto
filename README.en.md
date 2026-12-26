@@ -51,10 +51,10 @@ I develop and design solutions focused on infrastructure, security, and systems 
       <p><a href="https://github.com/isora-cloud-group/isora-sentinel">↗ View repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📊 Cockpit Read-Only Monitor</h3>
-      <p><b>Ubuntu Server · Polkit · PCP</b></p>
-      Linux observability implementation under the principle of least privilege, separating server monitoring from privileged administration.
-      <p><a href="https://github.com/isora-cloud-group/cockpit-readonly-monitor">↗ View repository</a></p>
+      <h3>📡 NetProbe</h3>
+      <p><b>Python · Multi-Interface Probing · SecOps Auditing</b></p>
+      Modular network continuity multimeter with differentiated audio/visual alerts, simultaneous multi-interface probing (TCP/ICMP/DNS/Gateway), and built-in static AST/bytecode auditing.
+      <p><a href="https://github.com/isora-cloud-group/netprobe">↗ View repository</a></p>
     </td>
   </tr>
 </table>
