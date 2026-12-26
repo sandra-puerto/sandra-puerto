@@ -51,10 +51,10 @@ Desarrollo y diseño soluciones orientadas a infraestructura, seguridad y admini
       <p><a href="https://github.com/isora-cloud-group/isora-sentinel">↗ Ver repositorio</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📊 Cockpit Read-Only Monitor</h3>
-      <p><b>Ubuntu Server · Polkit · PCP</b></p>
-      Implementación de observabilidad Linux bajo el principio de mínimo privilegio, separando la supervisión de servidores de la administración privilegiada.
-      <p><a href="https://github.com/isora-cloud-group/cockpit-readonly-monitor">↗ Ver repositorio</a></p>
+      <h3>📡 NetProbe</h3>
+      <p><b>Python · Multi-Interface Probing · SecOps Auditing</b></p>
+      Multímetro de continuidad de red modular con alertas diferenciadas por audio y visuales, sondeo simultáneo multi-interfaz (TCP/ICMP/DNS/Gateway) y auditoría estática AST/bytecode incorporada.
+      <p><a href="https://github.com/isora-cloud-group/netprobe">↗ Ver repositorio</a></p>
     </td>
   </tr>
 </table>
