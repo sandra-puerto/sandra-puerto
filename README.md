@@ -35,9 +35,11 @@ Tecnóloga SENA (Tarjeta Profesional COPNIA) · Bogotá D.C., Colombia
 
 ## 👩‍💻 Perfil profesional
 
-**Analista de Soporte e Infraestructura TI** con más de 2 años de experiencia en administración autónoma de servidores Linux, identidades en Active Directory y servicios corporativos (DHCP, Microsoft 365).
+Administradora de Sistemas (Systems Administrator / SysAdmin) orientada a **soporte e infraestructura TI**, con experiencia en entornos híbridos Linux y Windows, virtualización, administración de servicios corporativos, hardening y automatización operativa.
 
-Experiencia resolviendo incidentes críticos de infraestructura y gestionando el ciclo de vida de activos tecnológicos. Tecnóloga en Análisis y Desarrollo de Software (Tarjeta Profesional COPNIA), cursando Ingeniería de Software en la Universidad de La Salle. Enfocada en la **continuidad operativa** y el **acceso seguro**.
+Mi enfoque combina continuidad operativa, control de acceso y optimización de recursos mediante soluciones técnicamente sólidas, documentadas y reproducibles.
+
+Me interesa especialmente diseñar arquitecturas que respondan a necesidades reales de operación, reduzcan dependencias innecesarias y permitan mantener el control sobre la infraestructura y los datos.
 
 <div align="center">
 

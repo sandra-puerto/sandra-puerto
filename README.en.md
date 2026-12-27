@@ -35,9 +35,11 @@ SENA Technologist (COPNIA Licensed) · Bogotá D.C., Colombia
 
 ## 👩‍💻 Professional Profile
 
-**IT Support & Infrastructure Analyst** with over 2 years of experience autonomously managing Linux servers, Active Directory identities, and corporate services (DHCP, Microsoft 365).
+Systems Administrator (SysAdmin) focused on **IT support and infrastructure**, with experience in hybrid Linux and Windows environments, virtualization, corporate services administration, hardening, and operational automation.
 
-Experienced in resolving critical infrastructure incidents and managing the IT asset lifecycle. Software Analysis & Development Technologist (COPNIA licensed) currently pursuing a Software Engineering degree at Universidad de La Salle. Focused on **operational continuity** and **secure access**.
+My approach combines operational continuity, access control, and resource optimization through technically sound, documented, and reproducible solutions.
+
+I am especially interested in designing architectures that meet real operational needs, reduce unnecessary dependencies, and maintain full control over infrastructure and data.
 
 <div align="center">
 
