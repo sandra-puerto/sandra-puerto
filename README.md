@@ -17,6 +17,9 @@
 <a href="https://linkedin.com/in/sandra-puerto">
   <img src="https://img.shields.io/badge/LinkedIn-sandra--puerto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
+<a href="mailto:contacto@sandrapuerto.com">
+  <img src="https://img.shields.io/badge/Email-contacto%40sandrapuerto.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 <a href="https://github.com/isora-cloud-group">
   <img src="https://img.shields.io/badge/Isora%20Cloud%20Group-Organizaci%C3%B3n-181717?style=for-the-badge&logo=github&logoColor=white" alt="Isora Cloud Group" />
 </a>
@@ -39,12 +42,9 @@ Tecnóloga SENA (Tarjeta Profesional COPNIA) · Bogotá D.C., Colombia
 
 Experiencia resolviendo incidentes críticos de infraestructura y gestionando el ciclo de vida de activos tecnológicos. Tecnóloga en Análisis y Desarrollo de Software (Tarjeta Profesional COPNIA), cursando Ingeniería de Software en la Universidad de La Salle. Enfocada en la **continuidad operativa** y el **acceso seguro**.
 
-<div align="center">
-
-> 🌐 **¿Quieres conocer mi trayectoria completa?**  
+> [!NOTE]
+> **¿Quieres conocer mi trayectoria completa?**  
 > Visita **[sandrapuerto.com](https://sandrapuerto.com/)** para explorar mi experiencia laboral, indicadores de impacto, certificaciones verificables, cartas de recomendación y CV en PDF.
-
-</div>
 
 ## 🚀 Proyectos destacados
 
@@ -127,27 +127,11 @@ Estos proyectos forman parte del catálogo público desarrollado bajo la organiz
   </tr>
 </table>
 
-## 📫 Contacto
-
-<div align="center">
-  <a href="https://sandrapuerto.com/">
-    <img src="https://img.shields.io/badge/Portafolio-sandrapuerto.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
-  </a>
-  <a href="https://assets.sandrapuerto.com/docs/cv-sandra-puerto.pdf">
-    <img src="https://img.shields.io/badge/CV-PDF-0F172A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV en PDF" />
-  </a>
-  <a href="https://linkedin.com/in/sandra-puerto">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:contacto@sandrapuerto.com">
-    <img src="https://img.shields.io/badge/Email-contacto%40sandrapuerto.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
-
 ---
 
 <div align="center">
 
-*Continuidad Operativa y Acceso Seguro · © 2026 Sandra Gabriela Puerto Torres*
+*Continuidad Operativa y Acceso Seguro · [sandrapuerto.com](https://sandrapuerto.com/) · [contacto@sandrapuerto.com](mailto:contacto@sandrapuerto.com)*  
+*© 2026 Sandra Gabriela Puerto Torres*
 
 </div>
