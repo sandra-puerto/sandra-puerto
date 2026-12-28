@@ -1,24 +1,24 @@
 <div align="center">
 
-<a href="https://sandrapuerto.com/en/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Sandra%20Puerto&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Systems%20Administrator&descAlignY=60&descSize=15" width="100%" alt="Sandra Puerto - Systems Administrator" />
+<a href="https://sandrapuerto.com/">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,100:0F172A&height=180&section=header&text=Sandra%20Puerto&fontSize=46&fontColor=F8FAFC&fontAlignY=40&desc=Systems%20Administrator&descAlignY=62&descSize=16" width="100%" alt="Sandra Puerto - Systems Administrator" />
 </a>
 
 [Español](README.md) | **English**
 
-<br>
+<br />
 
-<a href="https://sandrapuerto.com/en/">
-  <img src="https://img.shields.io/badge/Website-sandrapuerto.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+<a href="https://sandrapuerto.com/">
+  <img src="https://img.shields.io/badge/Website-sandrapuerto.com-0284C7?style=flat-square" alt="Website" />
 </a>
-<a href="https://assets.sandrapuerto.com/docs/cv-sandra-puerto-en.pdf">
-  <img src="https://img.shields.io/badge/CV-Download%20PDF-0F172A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV (PDF)" />
+<a href="https://assets.sandrapuerto.com/docs/cv-sandra-puerto.pdf">
+  <img src="https://img.shields.io/badge/CV-Download_PDF-0F172A?style=flat-square" alt="Download CV PDF" />
 </a>
 <a href="https://linkedin.com/in/sandra-puerto">
-  <img src="https://img.shields.io/badge/LinkedIn-sandra--puerto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-sandra--puerto-0A66C2?style=flat-square" alt="LinkedIn" />
 </a>
 <a href="https://github.com/isora-cloud-group">
-  <img src="https://img.shields.io/badge/Isora%20Cloud%20Group-Organization-181717?style=for-the-badge&logo=github&logoColor=white" alt="Isora Cloud Group" />
+  <img src="https://img.shields.io/badge/Isora_Cloud_Group-GitHub-181717?style=flat-square" alt="Isora Cloud Group" />
 </a>
 
 </div>
@@ -27,64 +27,50 @@
 
 <div align="center">
 
-### Operational Continuity & Secure Access
-
-SENA Technologist (COPNIA Licensed) · Bogotá D.C., Colombia
-
-</div>
-
-## 👩‍💻 Professional Profile
-
-Systems Administrator (SysAdmin) focused on **IT support and infrastructure**, with experience in hybrid Linux and Windows environments, virtualization, corporate services administration, hardening, and operational automation.
-
-My approach combines operational continuity, access control, and resource optimization through technically sound, documented, and reproducible solutions.
-
-I am especially interested in designing architectures that meet real operational needs, reduce unnecessary dependencies, and maintain full control over infrastructure and data.
-
-<div align="center">
-
-> 🌐 **Want to see my full background?**  
-> Visit **[sandrapuerto.com/en](https://sandrapuerto.com/en/)** to explore my work experience, impact metrics, verifiable certifications, recommendation letters, and downloadable PDF resume.
+**Operational Continuity and Secure Access**  
+SENA Technologist (COPNIA Professional License) · Bogotá D.C., Colombia
 
 </div>
 
-## 🚀 Featured Projects
+## Professional Profile
 
-Solutions built to solve real infrastructure and IT operations needs, prioritizing security, automation, maintainability, and resource efficiency.
+Systems Administrator focused on **IT support and infrastructure**, with experience in hybrid Linux and Windows environments, virtualization, corporate service administration, security hardening, and operational automation.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ Isora Sentinel</h3>
-      <p><b>Windows · PowerShell · C# · Security Auditing</b></p>
-      Toolkit for Windows endpoint preventive maintenance, system integrity checks, security assessment, and event auditing with structured NDJSON reporting, requiring no resident agents or third-party dependencies.
-      <p><a href="https://github.com/isora-cloud-group/Isora-Sentinel">↗ View repository</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📡 NetProbe</h3>
-      <p><b>Python · TCP/ICMP/DNS · WAV/CSV · SecOps</b></p>
-      Modular network continuity multimeter for Windows and Ubuntu Server with simultaneous multi-interface probing, debounce false-alarm protection, differentiated WAV audio and visual alerts, ISP-ready CSV logs, and built-in AST/bytecode SecOps auditing.
-      <p><a href="https://github.com/isora-cloud-group/netprobe">↗ View repository</a></p>
-    </td>
-  </tr>
-</table>
+My approach combines operational continuity, access control, and resource optimization through technically sound, documented, and reproducible solutions designed to reduce unnecessary dependencies and maintain control over infrastructure and data.
 
-### ☁️ Isora Cloud Group
+> **Want to explore my full background?**  
+> Visit **[sandrapuerto.com](https://sandrapuerto.com/)** to view my work experience, impact metrics, verifiable certifications, recommendation letters, and PDF CV.
 
-These projects are part of the public catalog developed under the **Isora Cloud Group** umbrella organization.
+---
+
+## Featured Projects
+
+These projects are part of **Isora Cloud Group**, my open-source initiative providing tools for infrastructure management and systems administration.
+
+| Project | Status | Focus |
+| :--- | :--- | :--- |
+| **[NetProbe](https://github.com/isora-cloud-group/netprobe)** | ![Stable](https://img.shields.io/badge/Stable-10B981?style=flat-square) | Modular network continuity multimeter (TCP, ICMP, and DNS) for Windows and Ubuntu Server with WAV audio alerts, visual notifications, and ISP-ready CSV logs. |
+| **[Isora Sentinel](https://github.com/isora-cloud-group/Isora-Sentinel)** | ![Under redesign](https://img.shields.io/badge/Under_redesign-0284C7?style=flat-square) | Suite for preventive maintenance, event auditing, and hardening on Windows with no resident agents or external dependencies. |
+| **[MongoDB Selective Seeder](https://github.com/isora-cloud-group/mongodb-selective-seeder)** | ![Stable](https://img.shields.io/badge/Stable-10B981?style=flat-square) | Cross-platform Docker Compose environment for selective MongoDB `.archive` dataset provisioning with dynamic `bsondump` introspection. |
+| **Vecture** | ![In development](https://img.shields.io/badge/In_development-6366F1?style=flat-square) | Modular architecture to isolate and publish multiple internal services without exposing ports or requiring a static public IP. |
 
 <div align="center">
+  <a href="https://isora.com.co">
+    <img src="https://img.shields.io/badge/Website-isora.com.co-0284C7?style=flat-square" alt="Website isora.com.co" />
+  </a>
   <a href="https://github.com/isora-cloud-group?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20public%20repositories-Isora%20Cloud%20Group-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all public repositories of Isora Cloud Group" />
+    <img src="https://img.shields.io/badge/Explore_repositories-Isora_Cloud_Group-0F172A?style=flat-square" alt="Explore public repositories at Isora Cloud Group" />
   </a>
 </div>
 
-## 🧰 Skills & Tech Stack
+---
+
+## Skills and Tech Stack
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🖥️ Infrastructure & Virtualization</h3>
+      <h3>Infrastructure and virtualization</h3>
       <p>
         <img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu Server" />
         <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows Server" />
@@ -96,7 +82,7 @@ These projects are part of the public catalog developed under the **Isora Cloud 
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 Networking & Security</h3>
+      <h3>Networking and security</h3>
       <p>
         <img src="https://img.shields.io/badge/Cloudflare_Tunnel-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Tunnel" />
         <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale" />
@@ -108,7 +94,7 @@ These projects are part of the public catalog developed under the **Isora Cloud 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏢 IT Administration & Operations</h3>
+      <h3>IT administration and operations</h3>
       <p>
         <img src="https://img.shields.io/badge/GLPI-2C3E50?style=flat-square" alt="GLPI" />
         <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Active Directory" />
@@ -117,7 +103,7 @@ These projects are part of the public catalog developed under the **Isora Cloud 
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ Systems, Scripting & Development</h3>
+      <h3>Systems, scripting, and development</h3>
       <p>
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -129,27 +115,27 @@ These projects are part of the public catalog developed under the **Isora Cloud 
   </tr>
 </table>
 
-## 📫 Contact
+---
+
+## Contact
 
 <div align="center">
-  <a href="https://sandrapuerto.com/en/">
-    <img src="https://img.shields.io/badge/Portfolio-sandrapuerto.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  <a href="https://sandrapuerto.com/">
+    <img src="https://img.shields.io/badge/Portfolio-sandrapuerto.com-0284C7?style=flat-square" alt="Portfolio" />
   </a>
-  <a href="https://assets.sandrapuerto.com/docs/cv-sandra-puerto-en.pdf">
-    <img src="https://img.shields.io/badge/CV-PDF-0F172A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV (PDF)" />
+  <a href="https://assets.sandrapuerto.com/docs/cv-sandra-puerto.pdf">
+    <img src="https://img.shields.io/badge/CV-PDF-0F172A?style=flat-square" alt="CV PDF" />
   </a>
   <a href="https://linkedin.com/in/sandra-puerto">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="LinkedIn" />
   </a>
   <a href="mailto:contacto@sandrapuerto.com">
-    <img src="https://img.shields.io/badge/Email-contacto%40sandrapuerto.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-contacto%40sandrapuerto.com-334155?style=flat-square" alt="Email" />
   </a>
 </div>
 
 ---
 
 <div align="center">
-
-*Operational Continuity & Secure Access · © 2026 Sandra Gabriela Puerto Torres*
-
+  <sub>Operational Continuity and Secure Access · © 2026 Sandra Gabriela Puerto Torres</sub>
 </div>
