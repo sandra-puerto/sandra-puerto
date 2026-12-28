@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://sandrapuerto.com/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,100:0F172A&height=180&section=header&text=Sandra%20Puerto&fontSize=46&fontColor=F8FAFC&fontAlignY=40&desc=Administradora%20de%20Sistemas&descAlignY=62&descSize=16" width="100%" alt="Sandra Puerto - Administradora de Sistemas" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Sandra%20Puerto&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Administradora%20de%20Sistemas&descAlignY=60&descSize=15" width="100%" alt="Sandra Puerto - Administradora de Sistemas" />
 </a>
 
 **Español** | [English](README.en.md)
